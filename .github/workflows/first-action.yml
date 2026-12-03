@@ -1,0 +1,16 @@
+# name of workflow
+name: First Workflow
+
+# trigger
+on: workflow_dispatch 
+
+# define jobs
+jobs:
+  # job name
+  first-job:
+    # define runner
+    runs-on: ubuntu-latest
+    # define steps
+    steps:
+      - name: Print hello #name of step so you can identify it
+        run: echo "Hello"
