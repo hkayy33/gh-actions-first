@@ -12,5 +12,14 @@ jobs:
     runs-on: ubuntu-latest
     # define steps
     steps:
-      - name: Print hello #name of step so you can identify it
-        run: echo "Hello"
+      - name: Step 1 #name of step so you can identify it
+        run: | 
+          echo "Hello"
+          echo "Step 1 - Success!"
+
+      - name: Step 2
+        run: 
+          echo "Step 2 - Success!"
+
+      - name: End
+        run: echo "The End."
